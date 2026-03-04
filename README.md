@@ -19,6 +19,8 @@ La aplicación permite cargar un conjunto de datos en formato CSV y mostrar visu
 - Plotly
 
 ## Cómo ejecutar la aplicación
+la URL del proyecto disponible se encuentra en: 
+`https://tripleten-sprint7-ozht.onrender.com/` 
 
 ```bash
 streamlit run app.py
